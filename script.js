@@ -70,7 +70,7 @@ function updateActiveNav() {
         const rect = section.getBoundingClientRect();
 
         if (rect.top <= triggerPoint && rect.bottom >= triggerPoint) {
-            current = section.id || "home";
+            current = section.id == "menu" ? "home" : section.id || "home";
         }
     });
 
